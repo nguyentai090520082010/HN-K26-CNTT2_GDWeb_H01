@@ -309,3 +309,46 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+
+/* Bản CSS đã sửa lại theo Mục 4.7 */
+img {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hero-img {
+  width: 100%;
+}
+
+/* Đặt breakpoint nhỏ trước, breakpoint lớn sau để cascade đúng */
+@media (min-width: 768px) {
+  .hero {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .hero-img {
+    flex: 0 0 45%;
+    max-width: 45%;
+  }
+
+  .card {
+    flex: 0 0 48%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    flex: 0 0 33.333%;
+  }
+}
